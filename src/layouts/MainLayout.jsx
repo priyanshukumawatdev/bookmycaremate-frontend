@@ -1,0 +1,18 @@
+import { Outlet } from 'react-router-dom'
+import Navbar from '../components/navbar/Navbar'
+import Footer from '../components/footer/Footer'
+import WhatsAppFloat from '../components/ui/WhatsAppFloat'
+
+export default function MainLayout() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <Navbar />
+      <main className="flex-1">
+        <Outlet />
+      </main>
+      <Footer /> 
+      <WhatsAppFloat />
+    </div>
+  )
+  
+}

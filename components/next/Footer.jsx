@@ -1,0 +1,11 @@
+import Link from 'next/link'
+import { assetUrl } from '@/lib/site'
+
+export default function Footer({ settings }) {
+  return <footer className="theme-footer text-white"><div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8 lg:py-14">
+    <div><div className="overflow-hidden rounded-xl bg-white p-2"><img src={assetUrl(settings.logoUrl)} alt={settings.businessName || 'BookMyCareMate'} className="h-20 w-full scale-125 object-contain" /></div><p className="mt-4 text-sm leading-6 text-white/60">{settings.footerDescription}</p><p className="mt-3 text-xs font-semibold text-teal-300">{settings.footerTagline}</p></div>
+    <div><h2 className="font-bold">Healthcare Services</h2><div className="mt-4 space-y-2 text-sm text-white/60"><Link className="block" href="/services?category=nursing-care">Home Nursing</Link><Link className="block" href="/services?category=mother-care">Mother Care</Link><Link className="block" href="/services?category=baby-care">Baby Care</Link><Link className="block" href="/services?category=elder-care">Elder Care</Link><Link className="block" href="/services">All Services</Link></div></div>
+    <div><h2 className="font-bold">Information & Policies</h2><div className="mt-4 space-y-2 text-sm text-white/60"><Link className="block" href="/about">About BookMyCareMate</Link><Link className="block" href="/blogs">Health Articles</Link><Link className="block" href="/faq">FAQ</Link><Link className="block" href="/terms">Terms & Conditions</Link><Link className="block" href="/privacy">Privacy Policy</Link><Link className="block" href="/refund">Refund Policy</Link><Link className="block" href="/payment">Payment Details</Link></div></div>
+    <div><h2 className="font-bold">Contact</h2><div className="mt-4 space-y-3 text-sm text-white/60"><a className="block hover:text-white" href={`tel:${settings.phone}`}>{settings.phone}</a><a className="block hover:text-white" href={`mailto:${settings.email}`}>{settings.email}</a><p>{settings.address}</p><Link className="inline-block font-bold text-green-400 hover:text-green-300" href="/contact">Send an inquiry →</Link></div></div>
+  </div><div className="border-t border-white/10 py-4 text-center text-xs text-white/45">{settings.copyrightText}</div></footer>
+}

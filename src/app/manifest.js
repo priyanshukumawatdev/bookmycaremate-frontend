@@ -1,0 +1,1 @@
+export default function manifest(){return {name:'BookMyCareMate Home Healthcare',short_name:'BookMyCareMate',description:'Professional home healthcare services',start_url:'/',display:'standalone',background_color:'#f3fbfa',theme_color:'#0d9488',icons:[{src:'/images/logo/careforever-brand-logo.png',sizes:'1024x1024',type:'image/png'}]}}
